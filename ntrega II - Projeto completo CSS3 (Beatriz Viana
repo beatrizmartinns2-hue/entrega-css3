@@ -1,0 +1,50 @@
+Entrega II - Projeto completo CSS3 (Beatriz Viana)
+*Aluna:** Beatriz Viana  
+**Disciplina:** Desenvolvimento Web — Unidade CSS3  
+**Professor:** (adicione o nome do seu professor)  
+**Data da entrega:** 29/10/2025  
+
+🔗 **Repositório público:**  
+https://github.com/BeatrizViana/entrega-css3  
+
+🔗 **Versão publicada (GitHub Pages):**  
+https://BeatrizViana.github.io/entrega-css3/
+
+---
+
+## 💡 Descrição do Projeto
+Esta segunda entrega foca na aplicação prática de **CSS3** para transformar a estrutura HTML da Entrega I em uma interface **profissional, responsiva e acessível**.  
+O projeto demonstra domínio de sistemas de design, layouts modernos, variáveis CSS e componentes interativos.
+## 🎨 Sistema de Design
+- **Paleta de cores:** 8 cores (primárias, secundárias e neutras);
+- **Tipografia:** 5 níveis hierárquicos de fonte;
+- **Espaçamento modular:** 8px, 16px, 24px, 32px, 48px, 64px;
+- **Design tokens** definidos via variáveis CSS customizadas (`:root`).
+
+---
+
+## 📐 Leiautes Responsivos
+- Layout principal com **CSS Grid** (12 colunas);
+- Uso de **Flexbox** em componentes internos;
+- **5 breakpoints responsivos** bem definidos (mobile, tablet, desktop);
+- Layouts adaptados para diferentes tipos de conteúdo.
+
+---
+
+## 🧭 Navegação
+- Menu principal com submenu **dropdown**;
+- Menu **hambúrguer** interativo para mobile.
+
+---
+
+## 🧩 Componentes de Interface
+- **Cards** de projetos responsivos;
+- **Botões** com estados (`hover`, `focus`, `active`, `disabled`);
+- **Formulários** estilizados e com validação visual;
+- **Componentes de feedback:** alerts, toasts e modals;
+- **Badges e tags** para categorização
+
+
+
+
+
